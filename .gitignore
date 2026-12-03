@@ -1,3 +1,6 @@
-__pycache__/
-site/
-.hmtask-*
+_site/
+.sass-cache/
+.jekyll-cache/
+.bundler/
+vendor/
+*.log

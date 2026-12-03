@@ -1,0 +1,9 @@
+title: Lectura crítica de la evidencia científica
+description: Curso autogestionado para buscar evidencia en MEDLINE/PubMed con estrategias documentadas y evaluarla críticamente antes de aplicarla en la práctica. Producción automatizada con sub-agentes.
+modules: ["modulo-01", "modulo-02", "modulo-03", "modulo-04", "modulo-05"]
+nombres:
+  modulo-01: "PubMed y MEDLINE desde cero"
+  modulo-02: "Estrategias de búsqueda y PICO"
+  modulo-03: "Jerarquía de la evidencia y diseños"
+  modulo-04: "Lectura crítica de un artículo"
+  modulo-05: "Proyecto final"

@@ -1,5 +1,0 @@
-pyyaml
-edge-tts
-reportlab
-mkdocs
-mkdocs-material

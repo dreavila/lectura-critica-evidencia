@@ -42,10 +42,10 @@ def main():
     ap.add_argument("--engine", choices=["edge", "elevenlabs"], default="edge")
     args = ap.parse_args()
 
-    guion = ROOT / "docs" / args.modulo / "audio" / "guion-L1.md"
+    guion = ROOT / "modules" / args.modulo / "audio" / "guion-L1.md"
     if not guion.exists():
         sys.exit("No existe " + str(guion))
-    out = ROOT / "docs" / args.modulo / "audio"
+    out = ROOT / "modules" / args.modulo / "audio"
     out.mkdir(exist_ok=True)
     pistas = dividir_guion(guion.read_text(encoding="utf-8"))
     if not pistas:
