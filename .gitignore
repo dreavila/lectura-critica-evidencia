@@ -4,3 +4,4 @@ _site/
 .bundler/
 vendor/
 *.log
+site/
