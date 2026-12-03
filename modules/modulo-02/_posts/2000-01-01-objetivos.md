@@ -2,7 +2,7 @@
 title: "Objetivos del módulo"
 ---
 
-# Objetivos — Módulo 2
+# Objetivos — Módulo 02
 
 Al finalizar este módulo, el estudiante podrá:
 

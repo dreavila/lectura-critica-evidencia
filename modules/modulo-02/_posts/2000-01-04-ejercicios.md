@@ -2,7 +2,7 @@
 title: "Ejercicios"
 ---
 
-# Ejercicios — Módulo 2
+# Ejercicios — Módulo 02
 
 ## [basico] Ejercicio 1 — Línea de sinónimos con OR
 

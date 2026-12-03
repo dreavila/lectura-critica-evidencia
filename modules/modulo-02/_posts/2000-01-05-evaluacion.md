@@ -2,7 +2,7 @@
 title: "Evaluación"
 ---
 
-# Evaluación — Módulo 2
+# Evaluación — Módulo 02
 
 ## Quiz (autoevaluación)
 

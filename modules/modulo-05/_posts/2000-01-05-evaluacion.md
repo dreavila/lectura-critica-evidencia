@@ -62,4 +62,4 @@ Marca tu resultado: **___ / 100**. Antes de entregar, verifica:
 - [ ] ¿Justifiqué por qué estos 3 artículos y no otros?
 - [ ] ¿Apliqué el checklist a los 3 artículos con comentarios?
 - [ ] ¿Mi síntesis responde la pregunta en 500 palabras o menos?
-Si respondes «no» a algún punto, corrígelo antes de entregar. Con 80/100 o más, marca `../progreso.md` para habilitar el certificado.
+Si respondes «no» a algún punto, corrígelo antes de entregar. Con 80/100 o más, marca tus notas de avance para habilitar el certificado.
