@@ -23,22 +23,25 @@ Material complementario: `02-ejemplos.md` (ejemplos trabajados y errores comunes
 
 ## Recursos multimedia
 
+
+## Recursos multimedia
+
 <!-- media-start -->
 ### Audio de las lecciones
-<audio controls src="pista-01.mp3"></audio>
+<audio controls src="audio/pista-01.mp3"></audio>
 
-<audio controls src="pista-02.mp3"></audio>
+<audio controls src="audio/pista-02.mp3"></audio>
 
-<audio controls src="pista-03.mp3"></audio>
+<audio controls src="audio/pista-03.mp3"></audio>
 
-<audio controls src="pista-04.mp3"></audio>
+<audio controls src="audio/pista-04.mp3"></audio>
 
-<audio controls src="pista-05.mp3"></audio>
+<audio controls src="audio/pista-05.mp3"></audio>
 
-<audio controls src="pista-06.mp3"></audio>
+<audio controls src="audio/pista-06.mp3"></audio>
 
-<audio controls src="pista-07.mp3"></audio>
+<audio controls src="audio/pista-07.mp3"></audio>
 
-<audio controls src="pista-08.mp3"></audio>
+<audio controls src="audio/pista-08.mp3"></audio>
 
 <!-- media-end -->
