@@ -1,0 +1,25 @@
+site_name: "Lectura crítica de la evidencia científica"
+docs_dir: docs
+site_dir: site
+theme:
+  name: material
+  language: es
+  features: [navigation.sections, toc.integrate]
+markdown_extensions:
+  - meta
+  - toc:
+      permalink: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+nav:
+  - Inicio: README.md
+  - Roadmap: roadmap.md
+  - Nivel 1 · Fundamentos:
+      - "Módulo 1 — PubMed y MEDLINE desde cero": modulo-01/README.md
+      - "Módulo 2 — Estrategias de búsqueda y PICO": modulo-02/README.md
+  - Nivel 2 · Aplicación:
+      - "Módulo 3 — Jerarquía de la evidencia y diseños": modulo-03/README.md
+      - "Módulo 4 — Lectura crítica de un artículo": modulo-04/README.md
+  - Nivel 3 · Proyecto:
+      - "Módulo 5 — Proyecto final": modulo-05/README.md
+  - Progreso: progreso.md

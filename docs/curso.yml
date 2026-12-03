@@ -1,0 +1,27 @@
+curso:
+  slug: lectura-critica-evidencia
+  titulo: "Lectura crítica de la evidencia científica: MEDLINE/PubMed práctico"
+  autor: "Dr. Carlos Hernández"
+  version: 1.0.0
+  idioma: es
+  fecha_creacion: 2026-12-03
+  duracion_horas: 10
+  audiencia: "Profesionales de la salud, residentes e investigadores que quieren buscar y evaluar evidencia en MEDLINE/PubMed"
+  prerequisitos:
+    - "Ninguno; nociones básicas de metodología son recomendables"
+  objetivo_general: "Al finalizar, el participante podra formular preguntas clínicas, buscar en PubMed con estrategias documentadas, jerarquizar la evidencia y evaluar críticamente un articulo antes de aplicarlo en la práctica."
+  niveles:
+    - id: 1
+      nombre: "Fundamentos"
+      modulos: [modulo-01, modulo-02]
+    - id: 2
+      nombre: "Aplicación"
+      modulos: [modulo-03, modulo-04]
+    - id: 3
+      nombre: "Proyecto"
+      modulos: [modulo-05]
+  evaluacion:
+    tipo: "quiz por modulo (>=80 %) + proyecto final"
+    aprobacion_porcentaje: 80
+  certificado: true
+  canales: [web, pdf, video, audio]
