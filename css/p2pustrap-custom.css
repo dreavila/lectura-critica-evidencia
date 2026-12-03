@@ -1,0 +1,25 @@
+/* p2pustrap-custom.css — reemplazo del scss original (compilado a mano para builds sin Sass) */
+@import url('https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css');
+
+/* Tipografia y base */
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+
+/* Navbar (estilo de la plantilla course-in-a-box) */
+.navbar.bg-dark, .navbar-dark { background-color: #343a40 !important; }
+.navbar .nav-link { color: rgba(255,255,255,.75) !important; }
+.navbar .nav-link:hover, .navbar .nav-item.active .nav-link { color: #fff !important; }
+.navbar-brand { color: #fff !important; }
+
+/* Jumbotron del curso (color definido en _config.yml jumbotron_color) */
+.jumbotron { background-color: #2C6E9E !important; color: #fff; margin-bottom: 2rem; }
+.jumbotron h1 { font-weight: 600; }
+.jumbotron .lead { color: rgba(255,255,255,.9); }
+.jumbotron img { max-height: 120px; margin-bottom: .5rem; }
+
+/* Contenido */
+.container section { margin-bottom: 3rem; }
+audio, video { display: block; margin: .5rem 0 1rem; width: 100%; max-width: 640px; }
+
+/* Footer */
+footer { background-color: #f8f9fa; padding: 1.5rem 0; margin-top: 3rem; font-size: .9rem; color: #6c757d; }
+footer a { color: #2C6E9E; }
